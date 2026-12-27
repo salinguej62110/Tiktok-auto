@@ -6,3 +6,5 @@
 | 2026-12-27 | 4-erreurs-gta6.mp4 | argent perdu fin du chapitre 1 (epargne 5 000 $), cash perdu si mort ou arrete, armes ramassees perdues, sauvegarde manuelle (15 emplacements) |
 | 2026-12-27 | semer-police-gta6.mp4 | tes etoiles ne partent pas : separer le duo (icone partenaire), changer toute la tenue, repeindre la voiture en pleine poursuite (refuse), ranger l arme (L1/LB), calmer un policier a une etoile (L2/LT) |
 | 2026-12-27 | conduite-auto-gta6.mp4 | conduite automatique (bas, Options, Rond), scanner une voiture avec WAiNK (haut, R1), sortir moteur allume (Triangle x2), glisser sur le capot (L3 puis Croix) |
+| 2026-12-28 | radio-clignotants-gta6.mp4 | radio : double-tap gauche (couper/rallumer) ; clignotants : tape gauche/droite en conduisant |
+| 2026-12-28 | mur-roulade-gta6.mp4 | appui contre un mur : maintenir Rond ; roulade en visee : tape X |
