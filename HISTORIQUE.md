@@ -8,3 +8,5 @@
 | 2026-12-27 | conduite-auto-gta6.mp4 | conduite automatique (bas, Options, Rond), scanner une voiture avec WAiNK (haut, R1), sortir moteur allume (Triangle x2), glisser sur le capot (L3 puis Croix) |
 | 2026-12-28 | radio-clignotants-gta6.mp4 | radio : double-tap gauche (couper/rallumer) ; clignotants : tape gauche/droite en conduisant |
 | 2026-12-28 | mur-roulade-gta6.mp4 | appui contre un mur : maintenir Rond ; roulade en visee : tape X |
+| 2026-12-28 | radio-clignotants-gta6.mp4 (v2, sans voix, sous-titres, musique rythmee) | meme sujets que v1 |
+| 2026-12-28 | mur-roulade-gta6.mp4 (v2, sans voix, sous-titres, musique rythmee) | meme sujets que v1 |
