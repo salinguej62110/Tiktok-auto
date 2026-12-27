@@ -10,3 +10,5 @@
 | 2026-12-28 | mur-roulade-gta6.mp4 | appui contre un mur : maintenir Rond ; roulade en visee : tape X |
 | 2026-12-28 | radio-clignotants-gta6.mp4 (v2, sans voix, sous-titres, musique rythmee) | meme sujets que v1 |
 | 2026-12-28 | mur-roulade-gta6.mp4 (v2, sans voix, sous-titres, musique rythmee) | meme sujets que v1 |
+| 2026-12-28 | radio-clignotants-gta6.mp4 (v3, sous-titres animes mot par mot, synchro rythme) | meme sujets |
+| 2026-12-28 | mur-roulade-gta6.mp4 (v3, sous-titres animes mot par mot, synchro rythme) | meme sujets |
