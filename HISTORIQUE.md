@@ -12,3 +12,4 @@
 | 2026-12-28 | mur-roulade-gta6.mp4 (v2, sans voix, sous-titres, musique rythmee) | meme sujets que v1 |
 | 2026-12-28 | radio-clignotants-gta6.mp4 (v3, sous-titres animes mot par mot, synchro rythme) | meme sujets |
 | 2026-12-28 | mur-roulade-gta6.mp4 (v3, sous-titres animes mot par mot, synchro rythme) | meme sujets |
+| 2026-12-29 | telephone-assis-gta6.mp4 | fleche haut du D-pad : ouvre le telephone ; maintenir Rond au bord d un quai : s asseoir, pieds dans l eau |
